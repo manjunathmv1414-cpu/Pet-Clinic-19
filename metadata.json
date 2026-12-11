@@ -1,0 +1,6 @@
+{
+  "name": "CloverPaws Veterinary Clinic",
+  "description": "Compassionate veterinary care, online appointment scheduling, and digital pet health portal for dogs and cats.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
